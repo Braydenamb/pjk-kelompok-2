@@ -13,9 +13,9 @@
 #include "freertos/task.h"
 
 // ====== WAJIB DISESUAIKAN, HARUS SAMA DENGAN ESP32-A ======
-const char* WIFI_SSID = "GANTI_NAMA_WIFI";
-const char* WIFI_PASS = "GANTI_PASSWORD_WIFI";
-IPAddress MQTT_BROKER(192, 168, 1, 14); // IPv4 Laptop A
+const char* WIFI_SSID = "opang room";
+const char* WIFI_PASS = "kikoenaktau";
+IPAddress MQTT_BROKER(192, 168, 1, 34); // IPv4 Laptop A
 
 // ====== PIN ======
 static const int PIN_SPI_MOSI  = 23;
